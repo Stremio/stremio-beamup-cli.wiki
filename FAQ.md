@@ -10,4 +10,4 @@
 
 3. Can I remove a project?
 
-- There is currently no built-in way of removing a project. If you need your project remove, please create an issue for it [on this page](https://github.com/Stremio/stremio-beamup/issues).
+- There is currently no built-in way of removing a project. If you need your project removed from BeamUp, please create an issue for it [on this page](https://github.com/Stremio/stremio-beamup/issues).
