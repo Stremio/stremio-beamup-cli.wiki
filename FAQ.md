@@ -16,10 +16,11 @@
 
 * This can happen due to an old BeamUp issue that created duplicate SSH key hashes. To fix it, run:
 
+NOTE: replace `YourBeamupHost` with the host you used to configure the beamup cli and `YourGithubUsername` with your actual github username
   ```bash
-  ssh -T dokku@a.baby-beamup.club
-  beamup config a.baby-beamup.club yourgithubusername
-  ssh -T dokku@a.baby-beamup.club
+  ssh -T dokku@YourBeamupHost
+  beamup config YourBeamupHost YourGithubUsername
+  ssh -T dokku@YourBeamupHost
   ```
 
   If the hash shown by the server changes after running `beamup config`, then that was the issue and your deploy should work normally.
